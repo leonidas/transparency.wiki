@@ -14,16 +14,7 @@ The whole point is to use _[Ubiquitous Language](http://en.wikipedia.org/wiki/Do
 
 ### How do I create event handlers?
 
-You certainly can set, e.g., `onclick` with directives
-
-```javascript
-directives = {
-  foo: function() {return {onclick: "alert('Foobar')"};}
-};
-```
-
-However, that's ugly and inefficient. I'd recommend using a [`jQuery.on`](http://api.jquery.com/on/) with 
-an appropriate selector. See [To-do example](https://github.com/leonidas/transparency/tree/master/examples/todo-app) for
+Setting, e.g., `onclick` event handlers with directives is ugly and inefficient. Use your favorite javascript library instead. With JQuery, [`.on`](http://api.jquery.com/on/) is particularly good. See [To-do example](https://github.com/leonidas/transparency/tree/master/examples/todo-app) for
 the details.
 
 ### How do I prepend/append content, e.g., in a chat application?
