@@ -10,7 +10,7 @@
 The whole point is to use _[Ubiquitous Language](http://en.wikipedia.org/wiki/Domain-driven_design)_, so first, take a look on your data and templates and eliminate the differences. If that's not feasible, there's couple of options:
 
 * Use directives to provide the mapping
-* Preprocess the data to match template before feeding it to `Transparency.render()`.
+* Preprocess the data to match the template before feeding it to `Transparency.render()`.
 
 ### How do I create event handlers?
 
