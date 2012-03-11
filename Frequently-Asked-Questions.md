@@ -60,7 +60,7 @@ Output:
 </div>
 ```
 
-### Is there other semantic template engines/frameworks?
+### Are there other semantic template engines/frameworks?
 
 * [KnockoutJS](http://knockoutjs.com/)
 * [Plates](https://github.com/flatiron/plates)
