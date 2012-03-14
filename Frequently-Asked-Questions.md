@@ -16,7 +16,7 @@ Try #transparency.js IRC channel on irc.freenode.net
 
 [Transparency.js vs Handlebars](http://jsperf.com/transparency-vs-handlebars-infinite-list)
 
-[DOM templates vs. innerHTML templates)(http://jsperf.com/dom-vs-innerhtml-based-templating/366)
+[DOM templates vs. innerHTML templates](http://jsperf.com/dom-vs-innerhtml-based-templating/366)
 
 ### What license Transparency.js uses?
 
