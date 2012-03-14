@@ -12,6 +12,12 @@ Try #transparency.js IRC channel on irc.freenode.net
 
 [Web IRC access](http://webchat.freenode.net/)
 
+### How fast is it?
+
+[Transparency.js vs Handlebars](http://jsperf.com/transparency-vs-handlebars-infinite-list)
+
+[DOM templates vs. innerHTML templates)(http://jsperf.com/dom-vs-innerhtml-based-templating/366)
+
 ### What license Transparency.js uses?
 
 MIT 
