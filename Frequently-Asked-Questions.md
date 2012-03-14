@@ -6,6 +6,16 @@
 * Transparency's method of operating on DOM nodes is faster than strings and innerHTML 
 * [Micro Templates Are Dead](http://blog.nodejitsu.com/micro-templates-are-dead)
 
+### Where can I contact developers for further support?
+
+Try #transparency.js IRC channel on irc.freenode.net
+
+[Web IRC access](http://webchat.freenode.net/)
+
+### What license Transparency.js uses?
+
+MIT 
+
 ### What to do if the data does not match the templates?
 
 The whole point is to use _[Ubiquitous Language](http://en.wikipedia.org/wiki/Domain-driven_design)_, so first, take a look on your data and templates and eliminate the differences. If that's not feasible, there's couple of options:
