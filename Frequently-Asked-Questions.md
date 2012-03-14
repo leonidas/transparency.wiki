@@ -1,3 +1,9 @@
+### What problems Transparency solves?
+
+Transparency is mainly used as a client-side templating solution. A common use case could be where a web browser fetches JSON data via AJAX and renders dynamic parts of a page depending on this data.
+
+Transparency can be used on a server-side with Node.js.
+
 ### Why should I use Transparency and DOM based templating?
 
 * Javascript is a powerful language. Why use anything less for the template logic? No nee to learn yet another microlanguage.
@@ -5,12 +11,6 @@
 * Transparency templates do not need to be compiled and do not contribute to page load latency
 * Transparency's method of operating on DOM nodes is faster than strings and innerHTML 
 * [Micro Templates Are Dead](http://blog.nodejitsu.com/micro-templates-are-dead)
-
-### What problems Transparency solves?
-
-Transparency is mainly used as a client-side templating solution. A common use case could be where a web browser fetches JSON data via AJAX and renders dynamic parts of a page depending on this data.
-
-Transparency can be used on a server-side with Node.js.
 
 ### Where can I contact developers for further support?
 
