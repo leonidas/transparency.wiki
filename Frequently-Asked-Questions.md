@@ -18,6 +18,14 @@ Try #transparency.js IRC channel on irc.freenode.net
 
 [DOM templates vs. innerHTML templates](http://jsperf.com/dom-vs-innerhtml-based-templating/366)
 
+### Why Transparency.js is so fast?
+
+Transparency operates on DOM nodes instead of creating strings and then putting the resulting text through the (browser) HTML parser. Javascript engines driving DOM manipulation code have become faster and faster making this approach the fastest way of dealing with HTML templating.  
+
+There are variations between different web browsers and use cases but generally even in the worst scenario Transparency is at least as fast as competing solutions.
+
+Also because Transparency templates do not need to be separately parsed or compiled Transparency does not increase the page load or Javascript code start-up time unlike the alternatives.
+
 ### What license Transparency.js uses?
 
 MIT 
