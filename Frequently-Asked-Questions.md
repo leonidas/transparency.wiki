@@ -14,9 +14,10 @@ Transparency can be used on a server-side with Node.js.
 
 ### Where can I contact developers for further support?
 
-Try #transparency.js IRC channel on irc.freenode.net
+Try 
 
-[Web IRC access](http://webchat.freenode.net/)
+* #transparency.js IRC channel on irc.freenode.net - [Web IRC access](http://webchat.freenode.net/)
+* [Google discussion group](http://groups.google.com/group/transparencyjs)
 
 ### How fast is it?
 
