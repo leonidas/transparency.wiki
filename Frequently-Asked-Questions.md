@@ -3,6 +3,7 @@
 * innerHTML based templating is SLOW.
 * Javascript is a powerful language. Why use anything less for the template logic?
 * Transparency templates are valid HTML and play nice with other tools.
+* Transparency templates do not need to be compiled and do not contribute to page load latency
 * [Micro Templates Are Dead](http://blog.nodejitsu.com/micro-templates-are-dead)
 
 ### What to do if the data does not match the templates?
