@@ -1,3 +1,9 @@
+# Running a single spec file
+     
+     node --debug node_modules/jasmine-node/bin/jasmine-node --coffee --verbose spec/object_directives.spec.coffee 
+
+# Debugging .spec files with node, node inspector and coffeescript
+
 Install
 
     npm install node-inspector
