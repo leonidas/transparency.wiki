@@ -61,6 +61,12 @@ the details.
 Define a separate DOM section as a template, render the data, clone the result and append it to your view. See
 [Chat example](https://github.com/leonidas/transparency/tree/master/examples/chat) for the details.
 
+### Should I use Transparency on server-side?
+
+Probably not. On the server-side the templates would go through string -> DOM -> fill -> string transformation. On the client side the templates go through string -> DOM -> fill transformation. In most cases there would not be benefits running Transparency on the server, unless you simply prefer the API cleanliness.
+
+If you need something similar to Transparency you might want to check Plates (below).
+
 ### How do I create attributes?
 
 With directives.
