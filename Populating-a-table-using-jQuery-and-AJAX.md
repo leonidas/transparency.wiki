@@ -12,7 +12,7 @@ Here is an example which
 
 * Display error messgae if the data fetch fails
 
-* Otherwise populate the `<table>` with a data from the server
+* Otherwise populate the `<table>` with a data from the server and make this `<table>` visible
 
 Template:
 ```html
