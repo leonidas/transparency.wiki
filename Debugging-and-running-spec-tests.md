@@ -19,7 +19,7 @@ Run `jasmine-node` with node debugger breaking in on the first line
 
     node --debug-brk node_modules/jasmine-node/bin/jasmine-node --coffee --verbose spec
 
-Now your web browser should be in the active debugging sessions.
+Press *Refresh* in the web browser. Now your web browser should be in the active debugging sessions.
 
 Press *Run* in the top left corner.
 
