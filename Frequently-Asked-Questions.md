@@ -67,44 +67,6 @@ Probably not. On the server-side the templates would go through string -> DOM ->
 
 If you need something similar to Transparency you might want to check Plates (below).
 
-### How do I create attributes?
-
-With directives.
-
-Template:
-
-```html
-<div id="template">
-  <a class="name"></a>  
-</div>
-```
-
-Javascript:
-```javascript
-$(document).ready(function() {
-
-  data = {
-    link: "http://opensourcehacker.com",
-    name: "Open Source Hacker"
-    };
-
-  directives = {
-    name: function(elem) { 
-          return {href: this.link};
-      }
-    };
-
-  $("#template").render(data, directives);
-});
-```
-
-Output:
-```html
-<div id="template">
-  <a class="name" href="http://opensourcehacker.com">Open Source Hacker</a>  
-</div>
-```
-
 ### Are there other semantic template engines/frameworks?
 
 * [KnockoutJS](http://knockoutjs.com/)
