@@ -25,9 +25,9 @@ Example:
                         var $elem = $(target.element);
 
                         // Now you can use all jQuery's goodness on the node
-                        elem.append("<td><span></span>");
+                        $elem.append("<td>");
                         // Set CSS class using incoming object myCSSClass attribute 
-                        elem.addClass(this.myCSSClass);
+                        $elem.addClass(this.myCSSClass);
                         // etc...
                     }
           }
