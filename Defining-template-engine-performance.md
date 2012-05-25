@@ -23,17 +23,23 @@ For string-based template engines, there's more or less just one relevant intera
 * Creating and removing new DOM elements, even if the elements are detached from DOM
 * Running `document.getElementByTagName` and similar queries
 
+The per-test browser differences source from following subsystems
+
+* The speed and optimization strategies of JIT engine
+
+* The speed and optimization strategies of regular expression engine
+
+* The speed and optimization strategies of DOM implementation
+
 # Optimization techniques employed in Transparency
 
 # Show me the money
 
-Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). Related result graphs were updated 2012-05.
-
-http://jsperf.com/transparency-vs-handlebars-finite-list/8  
-http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
-http://jsperf.com/dom-vs-innerhtml-based-templating/366  
-
+Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). You can repeat the results in your own browser by clicking on of the links below. Related result graphs were updated 2012-05.
+  
 **Template language shootoff - DOM vs. innerHTML**
+
+http://jsperf.com/dom-vs-innerhtml-based-templating/366  
 
 * Note: Because Transparency is so fast we have a scale problem on this diagram. *
 
@@ -41,8 +47,13 @@ http://jsperf.com/dom-vs-innerhtml-based-templating/366
 
 **Transparency vs. Handlebars finite lists**
 
-![xxx](https://github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-25%20at%204.47.02%20PM.png)
+http://jsperf.com/transparency-vs-handlebars-finite-list/8
+
+![xxx](https://github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-
+25%20at%204.47.02%20PM.png)
 
 ## Transparency vs. Handlebars infinite lists
+
+http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
 
 ![xxx](https://github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-25%20at%204.47.33%20PM.png)
