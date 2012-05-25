@@ -18,4 +18,9 @@ http://jsperf.com/dom-vs-innerhtml-based-templating/366
 
 # How browsers work from template engine point of view?
 
+For string-based template engines, there's more or less just one relevant interaction with the browser. That is, assigning the HTML snippet to `.innerHTML` of the parent element. At that point, the browser discards all the existing child nodes, parses the HTML snippet to DOM elements and appends them as child nodes to the parent element. Naturally, if the parent element is visible, the operation also triggers reflow calculations.
+
+**With string-based templates, HTML parser and reflow calculations use 90% of the total rendering time.** It really doesn't matter much which is faster, Hogan or Handlebars, if you use them on the client-side.
+
 # Strategies and tactics employed in Transparency
+
