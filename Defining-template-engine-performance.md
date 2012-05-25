@@ -57,6 +57,8 @@ Below is a collection of client-side template performance tests on [jsperf.com](
   
 ## Template language shootoff - DOM vs. innerHTML
 
+*Note: This test renders static data all over again, which gives Transparency a lot of chances to optimize.*
+
 http://jsperf.com/dom-vs-innerhtml-based-templating/366  
 
 ![xxx](https://github.com/downloads/miohtama/transparency/JavaScript%20template%20language%20shootoff%20%C2%B7%20jsPerf.png)
