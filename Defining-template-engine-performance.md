@@ -49,8 +49,7 @@ http://jsperf.com/dom-vs-innerhtml-based-templating/366
 
 http://jsperf.com/transparency-vs-handlebars-finite-list/8
 
-![xxx](https://github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-
-25%20at%204.47.02%20PM.png)
+![xxx](http://cloud.github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-25%20at%204.47.02%20PM.png)
 
 ## Transparency vs. Handlebars infinite lists
 
