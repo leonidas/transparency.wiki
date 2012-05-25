@@ -59,8 +59,6 @@ Below is a collection of client-side template performance tests on [jsperf.com](
 
 http://jsperf.com/dom-vs-innerhtml-based-templating/366  
 
-*Note: Because Transparency is so fast we have a scale problem on the diagram below.*
-
 ![xxx](https://github.com/downloads/miohtama/transparency/JavaScript%20template%20language%20shootoff%20%C2%B7%20jsPerf.png)
 
 ## Transparency vs. Handlebars finite lists
