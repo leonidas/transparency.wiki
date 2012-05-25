@@ -10,12 +10,6 @@ Regarding template engines, there's no general 'performance' to be measured. It'
 
 This article is focused on client-side performance, as that's the primary target for Transparency.
 
-# Show me the money
-
-http://jsperf.com/transparency-vs-handlebars-finite-list/8  
-http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
-http://jsperf.com/dom-vs-innerhtml-based-templating/366  
-
 # How browsers work from template engine point of view?
 
 For string-based template engines, there's more or less just one relevant interaction with the browser. That is, assigning the HTML snippet to `.innerHTML` of the parent element. At that point, the browser discards all the existing child nodes, parses the HTML snippet to DOM elements and appends them as child nodes to the parent element. Naturally, if the parent element is visible, the operation also triggers reflow calculations.
@@ -24,3 +18,10 @@ For string-based template engines, there's more or less just one relevant intera
 
 # Strategies and tactics employed in Transparency
 
+# Show me the money
+
+Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). Related result graphs are taken 2012-05.
+
+http://jsperf.com/transparency-vs-handlebars-finite-list/8  
+http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
+http://jsperf.com/dom-vs-innerhtml-based-templating/366  
