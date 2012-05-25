@@ -20,8 +20,16 @@ For string-based template engines, there's more or less just one relevant intera
 
 # Show me the money
 
-Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). Related result graphs are taken 2012-05.
+Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). Related result graphs were updated 2012-05.
 
 http://jsperf.com/transparency-vs-handlebars-finite-list/8  
 http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
 http://jsperf.com/dom-vs-innerhtml-based-templating/366  
+
+## Template language shootoff - DOM vs. innerHTML
+
+![xxx](https://github.com/downloads/miohtama/transparency/JavaScript%20template%20language%20shootoff%20%C2%B7%20jsPerf.png)
+
+## Transparency vs. Handlebars finite lists
+
+## Transparency vs. Handlebars infinite lists
