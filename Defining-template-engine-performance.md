@@ -14,7 +14,7 @@ This article is focused on client-side performance, as that is the primary targe
 
 For string-based template engines, there's more or less just one relevant interaction with the browser. That is, assigning the HTML snippet to `.innerHTML` of the parent element. At that point, the browser discards all the existing child nodes, parses the HTML snippet to DOM elements and appends them as child nodes to the parent element. Naturally, if the parent element is visible, the operation also triggers reflow calculations.
 
-**With string-based templates, HTML parser uses 80% to 90% of the total rendering time.** As that something template engines can't optimize, it really doesn't matter much which is faster, [Mustache, Handlebars or Hogan](http://jsperf.com/hadlebars-vs-hogan-vs-mustache), if you use them on the client-side.
+**With string-based templates, parsing HTML string to DOM objects with** `.innerHTML` **takes 80% to 90% of the total rendering time.** As template engines can't optimize that, it really doesn't matter much which is faster, [Mustache, Handlebars or Hogan](http://jsperf.com/hadlebars-vs-hogan-vs-mustache), if you use them on the client-side. Even though one might be faster in generating HTML strings, overall they have about the same performance.
 
 **With DOM-based template engines, there's many interactions with the DOM API.** Identifying the costly ones opens doors for optimizations. However, most of the DOM template engines have naive implementation, without any kind of optimization. At least following actions have significant cost
 
