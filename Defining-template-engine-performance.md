@@ -26,10 +26,14 @@ http://jsperf.com/transparency-vs-handlebars-finite-list/8
 http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
 http://jsperf.com/dom-vs-innerhtml-based-templating/366  
 
-## Template language shootoff - DOM vs. innerHTML
+**Template language shootoff - DOM vs. innerHTML**
 
 ![xxx](https://github.com/downloads/miohtama/transparency/JavaScript%20template%20language%20shootoff%20%C2%B7%20jsPerf.png)
 
-## Transparency vs. Handlebars finite lists
+**Transparency vs. Handlebars finite lists**
+
+![xxx](https://github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-25%20at%204.47.02%20PM.png)
 
 ## Transparency vs. Handlebars infinite lists
+
+![xxx](https://github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-25%20at%204.47.33%20PM.png)
