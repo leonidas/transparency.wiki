@@ -35,6 +35,8 @@ http://jsperf.com/dom-vs-innerhtml-based-templating/366
 
 **Template language shootoff - DOM vs. innerHTML**
 
+* Note: Because Transparency is so fast we have a scale problem on this diagram. *
+
 ![xxx](https://github.com/downloads/miohtama/transparency/JavaScript%20template%20language%20shootoff%20%C2%B7%20jsPerf.png)
 
 **Transparency vs. Handlebars finite lists**
