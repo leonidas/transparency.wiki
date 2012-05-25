@@ -37,7 +37,7 @@ Browser differences in the test cases can be explained by the following
 
 Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). You can repeat the results in your own browser by clicking on of the links below. Related result graphs were updated 2012-05.
   
-**Template language shootoff - DOM vs. innerHTML**
+## Template language shootoff - DOM vs. innerHTML
 
 http://jsperf.com/dom-vs-innerhtml-based-templating/366  
 
@@ -45,7 +45,7 @@ http://jsperf.com/dom-vs-innerhtml-based-templating/366
 
 ![xxx](https://github.com/downloads/miohtama/transparency/JavaScript%20template%20language%20shootoff%20%C2%B7%20jsPerf.png)
 
-**Transparency vs. Handlebars finite lists**
+## Transparency vs. Handlebars finite lists
 
 http://jsperf.com/transparency-vs-handlebars-finite-list/8
 
