@@ -16,7 +16,7 @@ For string-based template engines, there's more or less just one relevant intera
 
 **With string-based templates, HTML parser uses 80% to 90% of the total rendering time.** As that something template engines can't optimize, it really doesn't matter much which is faster, [Mustache, Handlebars or Hogan](http://jsperf.com/hadlebars-vs-hogan-vs-mustache), if you use them on the client-side.
 
-**With DOM-based template engines, there's many interactions with the DOM API.** Identifying the costly ones opens doors for optimizations. However, most of the DOM template engines have naive implementation, without any kind of optimization. At least following actions have a significant cost
+**With DOM-based template engines, there's many interactions with the DOM API.** Identifying the costly ones opens doors for optimizations. However, most of the DOM template engines have naive implementation, without any kind of optimization. At least following actions have significant cost
 
 * Manipulating visible elements (triggers reflow calculations)
 * Reading or writing `.innerHTML`, `.className` or other attributes, even if the elements are detached from DOM
