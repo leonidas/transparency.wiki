@@ -43,7 +43,7 @@ For string-based template engines, there's more or less just one relevant intera
 
 ### Techniques
 
-**Minimize manipulating of the visible elements**
+**Minimize manipulating of the visible DOM elements.** By far the easiest optimization. Transparency implements this by detaching the context node at the before any manipulations and attaching it back to its place after all the manipulations have been done. This way, only two reflow calculations are triggered, even rendering when rendering a list of hundreds of models.
 
 **Create new template instances only if needed and keep them forever**
 
