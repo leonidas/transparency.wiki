@@ -14,9 +14,16 @@ This article is focused on client-side performance, as that's the primary target
 
 For string-based template engines, there's more or less just one relevant interaction with the browser. That is, assigning the HTML snippet to `.innerHTML` of the parent element. At that point, the browser discards all the existing child nodes, parses the HTML snippet to DOM elements and appends them as child nodes to the parent element. Naturally, if the parent element is visible, the operation also triggers reflow calculations.
 
-**With string-based templates, HTML parser and reflow calculations use 90% of the total rendering time.** It really doesn't matter much which is faster, Hogan or Handlebars, if you use them on the client-side.
+**With string-based templates, HTML parser and reflow calculations use 90% of the total rendering time.** It really doesn't matter much which is faster, [Mustache, Handlebars or Hogan](http://jsperf.com/hadlebars-vs-hogan-vs-mustache), if you use them on the client-side.
 
-# Strategies and tactics employed in Transparency
+**With DOM-based template engines, there's many interactions with DOM API. Identifying the costly ones opens doors for optimizations.** However, most of the DOM template engines have naive implementation, without any kind of optimization. At least following actions are known to have significant cost
+
+* Manipulating visible elements (triggers reflow calculations)
+* Reading or writing `.innerHTML`, `.className` or other attributes, even if the elements are detached from DOM
+* Creating and removing new DOM elements, even if the elements are detached from DOM
+* Running `document.getElementByTagName` and similar queries
+
+# Optimization techniques employed in Transparency
 
 # Show me the money
 
