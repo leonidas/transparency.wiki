@@ -26,12 +26,30 @@ For string-based template engines, there's more or less just one relevant intera
 **Naturally, performance characteristics of the browsers varies.** From the template engine point of view, main browser differences in the test cases can be explained by
 
 * The speed and optimization strategies of the JIT engine
-
 * The speed and optimization strategies of the regular expression engine
-
 * The speed and optimization strategies of the DOM implementation
 
 # Optimization techniques employed in Transparency
+
+### Terminology
+
+* **Context**: The target node for `.render` call, e.g., `$('#template').render(data)`
+* **Data**: The data to be rendered. It might be a single model or list of models.
+* **Model**: Plain javascript object, i.e., key-value pairs. Keys are used to match values to the template elements.
+* **Template**: Original child nodes of the context. Never used for actual rendering.
+* **Template instance**: A cloned template with rendered model in place. The number of instances matches to the number of models.
+* **Instance cache**: Instances which are not in use at the moment.
+* **Query cache**: Instance specific cache for queries like `template.getElementsByClassName(key)`.
+
+### Techniques
+
+**Minimize manipulating of the visible elements**
+
+**Create new template instances only if needed and keep them forever**
+
+**Cache element queries**
+
+**Update instance values only if needed**
 
 # Show me the money
 
