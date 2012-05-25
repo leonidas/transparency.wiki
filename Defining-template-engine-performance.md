@@ -19,8 +19,8 @@ For string-based template engines, there's more or less just one relevant intera
 **With DOM-based template engines, there's many interactions with the DOM API.** Identifying the costly ones opens doors for optimizations. At least following actions have significant cost
 
 * Manipulating visible elements (triggers reflow calculations)
-* Reading or writing `.innerHTML`, `.className` or other attributes, even if the elements are detached from DOM
-* Creating or removing DOM elements, even if the elements are detached from DOM
+* Reading and writing `.innerHTML`, `.className` or other attributes, even if the elements are detached from DOM
+* Creating and removing DOM elements, even if the elements are detached from DOM
 * Running `document.getElementsByTagName` and similar queries
 
 **Naturally, performance characteristics of the browsers varies.** From the template engine point of view, main browser differences in the test cases can be explained by
@@ -45,7 +45,7 @@ For string-based template engines, there's more or less just one relevant intera
 
 **Minimize manipulating of the visible DOM elements.** By far the easiest optimization. Transparency implements this by detaching the context node at the before any manipulations and attaching it back to its place after all the manipulations have been done. This way, only two reflow calculations are triggered, even rendering when rendering a list of hundreds of models.
 
-**Create new template instances only if needed and keep them forever**
+**Create new DOM elements only if needed and keep them forever.** Let's imagine we've a to-do application with ten items on the list. You complete most of them and add a few more. Under the hood, Transparency detaches the template instances (i.e. list elements) from DOM as you complete the tasks. However, it keeps the unused instances in the instance cache. When you add new items, Transparency first uses template instances in instance cache. Only if there's not enough instances in the cache, new instances are created by cloning the template elements.
 
 **Cache element queries**
 
