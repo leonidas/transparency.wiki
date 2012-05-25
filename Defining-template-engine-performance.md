@@ -47,9 +47,9 @@ For string-based template engines, there's more or less just one relevant intera
 
 **Create new DOM elements only if needed and keep them forever.** Let's imagine we've a to-do application with ten items on the list. You complete most of them and add a few more. Under the hood, Transparency detaches the template instances (i.e. list elements) from DOM as you complete the tasks. However, it keeps the unused instances in the instance cache. When you add new items, Transparency first uses template instances in instance cache. Only if there's not enough instances in the cache, new instances are created by cloning the template elements.
 
-**Query cache.** Executing query selectors like `template.querySelectorAll(key)` is potentially expensive. So, Transparency saves the results to a query cache. The query itself, as well as the cache, is specific to a given template instance. This enables Transparency to render a list of models without template instances interfering each other. The query cache is initialized when the instance is used for the first time, which means that existing template instances are faster to use than new ones. This is an important reason to keep them until the end of world.
+**Cache query selector results.** Executing query selectors like `template.querySelectorAll(key)` is potentially expensive. So, Transparency saves the results to a query cache. The query itself, as well as the cache, is specific to a given template instance. This enables Transparency to render a list of models without template instances interfering each other. The query cache is initialized when the instance is used for the first time, which means that the existing template instances are faster to use than new ones. This is an important reason to keep and reuse instances until the end of world.
 
-**Update instance values only if needed**
+**Update element attributes only if needed.** Finally, getting and setting `text`, `html` or any attributes on DOM elements has a non-trivial cost, which is significantly larger than getting or setting a value in a plain javascript object. For that reason, Transparency saves the data values to its own data structures, remotely similar to `jQuery.data()` implementation. If there's no changes in the data between `.render(data)` calls, Trasparency doesn't even touch the DOM elements.
 
 # Show me the money
 
