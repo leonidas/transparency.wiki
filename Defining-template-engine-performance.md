@@ -23,7 +23,7 @@ For string-based template engines, there's more or less just one relevant intera
 * Creating and removing DOM elements, even if the elements are detached from DOM
 * Running `document.getElementsByTagName` and similar queries
 
-**Naturally, performance characteristics of the browsers varies.** From the template engine point of view, main browser differences in the test cases can be explained by
+**Naturally, performance characteristics varies between browser implementations.** From the template engine point of view, main browser differences in the test cases can be explained by
 
 * The speed and optimization strategies of the JIT engine
 * The speed and optimization strategies of the regular expression engine
