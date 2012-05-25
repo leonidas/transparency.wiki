@@ -21,7 +21,7 @@ For string-based template engines, there's more or less just one relevant intera
 * Manipulating visible elements (triggers reflow calculations)
 * Reading or writing `.innerHTML`, `.className` or other attributes, even if the elements are detached from DOM
 * Creating or removing DOM elements, even if the elements are detached from DOM
-* Running `document.getElementByTagName` and similar queries
+* Running `document.getElementsByTagName` and similar queries
 
 **Naturally, performance characteristics of the browsers varies.** From the template engine point of view, main browser differences in the test cases can be explained by
 
