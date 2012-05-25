@@ -39,7 +39,7 @@ For string-based template engines, there's more or less just one relevant intera
 * **Template**: Original child nodes of the context. Never used for actual rendering.
 * **Template instance**: A cloned template with rendered model in place. The number of instances matches to the number of models.
 * **Instance cache**: Instances which are not in use at the moment.
-* **Query cache**: Instance specific cache for queries like `template.getElementsByClassName(key)`.
+* **Query cache**: Instance specific cache for queries like `template.querySelectorAll(key)`.
 
 ### Techniques
 
@@ -47,7 +47,7 @@ For string-based template engines, there's more or less just one relevant intera
 
 **Create new DOM elements only if needed and keep them forever.** Let's imagine we've a to-do application with ten items on the list. You complete most of them and add a few more. Under the hood, Transparency detaches the template instances (i.e. list elements) from DOM as you complete the tasks. However, it keeps the unused instances in the instance cache. When you add new items, Transparency first uses template instances in instance cache. Only if there's not enough instances in the cache, new instances are created by cloning the template elements.
 
-**Cache element queries**
+**Query cache.** Executing query selectors like `template.querySelectorAll(key)` is potentially expensive. So, Transparency saves the results to a query cache. The query itself, as well as the cache, is specific to a given template instance. This enables Transparency to render a list of models without template instances interfering each other. The query cache is initialized when the instance is used for the first time, which means that existing template instances are faster to use than new ones. This is an important reason to keep them until the end of world.
 
 **Update instance values only if needed**
 
