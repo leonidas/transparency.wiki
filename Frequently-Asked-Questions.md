@@ -51,16 +51,6 @@ The whole point is to use _[Ubiquitous Language](http://en.wikipedia.org/wiki/Do
 * Use directives to provide the mapping
 * Preprocess the data to match the template before feeding it to `Transparency.render()`.
 
-### How do I create event handlers?
-
-Setting, e.g., `onclick` event handlers with directives is ugly and inefficient. Use your favorite javascript library instead. With JQuery, [`.on`](http://api.jquery.com/on/) is particularly good. See [To-do example](https://github.com/leonidas/transparency/tree/master/examples/todo-app) for
-the details.
-
-### How do I prepend/append content, e.g., in a chat application?
-
-Define a separate DOM section as a template, render the data, clone the result and append it to your view. See
-[Chat example](https://github.com/leonidas/transparency/tree/master/examples/chat) for the details.
-
 ### Should I use Transparency on server-side?
 
 Probably not. On the server-side the templates would go through string -> DOM -> fill -> string transformation. On the client side the templates go through string -> DOM -> fill transformation. In most cases there would not be benefits running Transparency on the server, unless you simply prefer the API cleanliness.
