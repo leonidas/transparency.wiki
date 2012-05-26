@@ -57,7 +57,7 @@ Below is a collection of client-side template performance tests on [jsperf.com](
   
 ## Template language shootoff - DOM vs. innerHTML
 
-*Note: This test renders static data all over again, which gives Transparency a lot of chances to optimize.*
+*Note: This test doesn't use random data. With static data, Transparency employs all the optimizations listed above.*
 
 http://jsperf.com/dom-vs-innerhtml-based-templating/366  
 
