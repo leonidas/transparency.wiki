@@ -37,7 +37,7 @@ For string-based template engines, there's more or less just one relevant intera
 * **Data**: The data to be rendered. It might be a single model or list of models.
 * **Model**: Plain javascript object, i.e., key-value pairs. Keys are used to match values to the template elements.
 * **Template**: Original child nodes of the context. Never used for actual rendering.
-* **Template instance**: A cloned template with rendered model in place. The number of instances matches to the number of models.
+* **Template instance**: Cloned from the template and used for rendering a single model. The number of instances matches to the number of models.
 * **Instance cache**: Instances which are not in use at the moment.
 * **Query cache**: Instance specific cache for queries like `template.querySelectorAll(key)`.
 
