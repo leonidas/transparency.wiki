@@ -54,14 +54,6 @@ For string-based template engines, there's more or less just one relevant intera
 # Show me the money
 
 Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). You can repeat the results in your own browser by clicking on of the links below. Related result graphs were updated 2012-05.
-  
-## Template language shootoff - DOM vs. innerHTML
-
-*Note: This test doesn't use random data. With static data, Transparency employs all the optimizations listed above.*
-
-http://jsperf.com/dom-vs-innerhtml-based-templating/366  
-
-![xxx](https://github.com/downloads/miohtama/transparency/JavaScript%20template%20language%20shootoff%20%C2%B7%20jsPerf.png)
 
 ## Transparency vs. Handlebars finite lists
 
