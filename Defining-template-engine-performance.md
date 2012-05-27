@@ -1,3 +1,5 @@
+_**Note:** There's ongoing discussion at [Reddit](http://www.reddit.com/r/javascript/comments/u5or7/defining_template_engine_performance/) on how client-side template engine performance should be measured. This article and the test cases needs to be updated accordingly._
+
 # Context is everything
 
 To measure a performance, one should first define the task. After that, the performance over that specific task can be measured. Clearly, any tool used for the task should produce the same end results, only with different performance.
@@ -51,18 +53,24 @@ For string-based template engines, there's more or less just one relevant intera
 
 **Update element attributes only if needed.** Finally, getting and setting `text`, `html` or any attributes on DOM elements has a non-trivial cost, which is significantly larger than getting or setting a value of a plain javascript object. For that reason, Transparency saves the data values to its own data structures, remotely similar to `jQuery.data()` implementation. If there's no changes in the data between `.render(data)` calls, Trasparency doesn't even touch the DOM elements.
 
-# Show me the money
+# Test cases
 
-Below is a collection of client-side template performance tests on [jsperf.com](http://jsperf.com). You can repeat the results in your own browser by clicking on of the links below. Related result graphs were updated 2012-05.
+**Considerations**
 
-## Transparency vs. Handlebars finite lists
+1. Use random data for each test *iteration* (test cycle is not good enough)
+2. Each template engine should produce DOM elements
+3. Append results to detached DOM element in order to avoid variance due to reflow calculations
+4. Attach the result node to DOM on `teardown` method in order to validate output easily
+5. Performance matters only with large amount of data
 
-http://jsperf.com/transparency-vs-handlebars-finite-list/8
+As Transparency builds its cache on first rendering, there's a significant performance difference between the first `.render` call and the subsequent calls. Thus, its first-time rendering performance should be measured separately from the subsequent calls.
 
-![xxx](http://cloud.github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-25%20at%204.47.02%20PM.png)
+_**Note:** The test cases below are not yet good enough for an objective comparison._
 
-## Transparency vs. Handlebars infinite lists
+**Transparency vs. Handlebars finite lists**
+
+http://jsperf.com/transparency-vs-handlebars-finite-list/10
+
+**Transparency vs. Handlebars infinite lists**
 
 http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
-
-![xxx](https://github.com/downloads/miohtama/transparency/Screen%20shot%202012-05-25%20at%204.47.33%20PM.png)
