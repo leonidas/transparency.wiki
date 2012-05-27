@@ -57,11 +57,11 @@ For string-based template engines, there's more or less just one relevant intera
 
 **Considerations**
 
-1. Use random data for each test *iteration* (test cycle is not good enough)
-2. Each template engine should produce DOM elements
-3. Append results to detached DOM element in order to avoid variance due to reflow calculations
-4. Attach the result node to DOM on `teardown` method in order to validate output easily
-5. Performance matters only with large amount of data
+1. Performance matters only with large amount of data
+2. Use random data for each test *iteration* (test cycle is not good enough)
+3. Each template engine should produce DOM elements
+4. Store results to a detached element in order to avoid variance due to reflow calculations
+5. Attach the result node to the document on `teardown` in order to validate output easily
 
 As Transparency builds its cache on first rendering, there's a significant performance difference between the first `.render` call and the subsequent calls. Thus, its first-time rendering performance should be measured separately from the subsequent calls.
 
