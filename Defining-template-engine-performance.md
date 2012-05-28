@@ -58,7 +58,7 @@ For string-based template engines, there's more or less just one relevant intera
 **Considerations**
 
 1. Performance matters only with large amount of data
-2. Template data needs to be random for iteration
+2. Template data needs to be random for each iteration
 3. Template engines should produce DOM elements
 4. Rendering target should be detached element in order to avoid variance due to reflow calculations
 5. After benchmark, rendering results should be attached to DOM and shown to the user in order to validate output easily
