@@ -65,11 +65,11 @@ For string-based template engines, there's more or less just one relevant intera
 
 As Transparency builds its cache on first rendering, there's a significant performance difference between the first `.render` call and the subsequent calls. Thus, its first-time rendering performance should be measured separately from the subsequent calls.
 
-_**Note:** The test cases below are not yet good enough for an objective comparison._
-
 **Transparency vs. Handlebars finite lists**
 
-http://jsperf.com/transparency-vs-handlebars-finite-list/10
+http://jsperf.com/transparency-vs-handlebars-finite-list/11
+
+_**Note:** The test cases below are not yet good enough for an objective comparison._
 
 **Transparency vs. Handlebars infinite lists**
 
