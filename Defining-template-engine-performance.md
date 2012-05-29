@@ -53,24 +53,20 @@ For string-based template engines, there's more or less just one relevant intera
 
 **Update element attributes only if needed.** Finally, getting and setting `text`, `html` or any attributes on DOM elements has a non-trivial cost, which is significantly larger than getting or setting a value of a plain javascript object. For that reason, Transparency saves the data values to its own data structures, remotely similar to `jQuery.data()` implementation. If there's no changes in the data between `.render(data)` calls, Trasparency doesn't even touch the DOM elements.
 
-# Test cases
-
-**Considerations**
+# Requirements for the test cases
 
 1. Performance matters only with large amount of data
 2. Template data needs to be random for each iteration
-3. Template engines should produce DOM elements
+3. Template engines should produce DOM elements. HTML strings needs to be parsed to DOM elements.
 4. Rendering target should be a detached element in order to avoid variance due to reflow calculations
-5. After benchmark, rendering results should be attached to DOM and shown to the user in order to validate output easily
+5. After benchmark, rendering results should be attached to DOM and shown to the user in order to validate the output easily
 
 As Transparency builds its cache on first rendering, there's a significant performance difference between the first `.render` call and the subsequent calls. Thus, its first-time rendering performance should be measured separately from the subsequent calls.
 
-**Transparency vs. Handlebars finite lists**
+# Test cases
 
+**Transparency vs. Handlebars infinite lists**  
+http://jsperf.com/transparency-vs-handlebars-infinite-list/9
+
+**Transparency vs. Handlebars finite lists**  
 http://jsperf.com/transparency-vs-handlebars-finite-list/11
-
-_**Note:** The test cases below are not yet good enough for an objective comparison._
-
-**Transparency vs. Handlebars infinite lists**
-
-http://jsperf.com/transparency-vs-handlebars-infinite-list/7  
