@@ -59,6 +59,8 @@ If you need something similar to Transparency you might want to check Plates (be
 
 ### Are there other semantic template engines/frameworks?
 
+Besides Transparency, there are several other server- and client-side logicless templating libraries. Some operate in Javascript space, some are bound to other programming languages and platforms.
+
 * [KnockoutJS](http://knockoutjs.com/)
 * [Plates](https://github.com/flatiron/plates)
 * [Weld](https://github.com/hij1nx/weld)
