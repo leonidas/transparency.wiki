@@ -1,4 +1,4 @@
-_**Note:** There's ongoing discussion at [Reddit](http://www.reddit.com/r/javascript/comments/u5or7/defining_template_engine_performance/) on how client-side template engine performance should be measured. This article and the test cases needs to be updated accordingly._
+_**Note:** There's ongoing discussion at [Reddit](http://www.reddit.com/r/javascript/comments/u5or7/defining_template_engine_performance/) on how client-side template engine performance should be measured. This article and the test cases are updated accordingly._
 
 # Context is everything
 
