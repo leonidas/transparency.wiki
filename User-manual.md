@@ -10,7 +10,7 @@ This manual is Wiki-based so please feel free to contribute examples for your ow
 
 [Populating a table using Transparency, jQuery, JSON and AJAX](https://github.com/leonidas/transparency/wiki/Populating-a-table-using-jQuery-and-AJAX)
 
-[Using Transparency with Backbone](http://esa-matti.suuronen.org/blog/2012/05/28/rendering-javascript-templates-without-rendering/)
+[Using Transparency with Backbone](https://github.com/leonidas/transparency/wiki/Using-Transparency-with-Backbone)
 
 ### Setting event handlers
 
