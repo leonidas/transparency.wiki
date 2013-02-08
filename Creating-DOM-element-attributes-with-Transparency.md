@@ -5,8 +5,9 @@ With directives.
 Template:
 
 ```html
-<div id="template">
-  <a class="my-item"></a>  
+<div class="template">
+  <a class="my-item"></a>
+  <p class="my-desc"></p>  
 </div>
 ```
 
@@ -16,23 +17,30 @@ $(document).ready(function() {
 
   data = {
     link: "http://opensourcehacker.com",
-    title: "Open Source Hacker"
+    title: "Open Source Hacker",
+    desc: "<b>Hacking</b> is just another <i>service</i> I offer"
     };
 
   directives = {
     'my-item': { 
           href: function() { return this.link; },
-          text : function() { return this.title }
-      }
-    };
+          text : function() { return this.title; }
+     },
+    'my-desc': {
+          html: function() { return this.desc; }
+     }
+  };
 
-  $("#template").render(data, directives);
+  $(".template").render(data, directives);
 });
 ```
 
 Output:
 ```html
-<div id="template">
-  <a class="name" href="http://opensourcehacker.com">Open Source Hacker</a>  
+<div class="template">
+  <a class="my-item" href="http://opensourcehacker.com">Open Source Hacker</a>
+  <p class="my-desc">
+    <b>Hacking</b>is just another
+    <i>service</i>I offer</p>
 </div>
 ```
