@@ -6,7 +6,7 @@ Transparency can be used on a server-side with Node.js.
 
 ### Why should I use Transparency and DOM based templating?
 
-* Javascript is a powerful language. Why use anything less for the template logic? No nee to learn yet another microlanguage.
+* Javascript is a powerful language. Why use anything less for the template logic? No need to learn yet another microlanguage.
 * Transparency templates are valid HTML and play nice with other tools.
 * Transparency templates do not need to be compiled and do not contribute to page load latency
 * Transparency's method of operating on DOM nodes is faster than strings and innerHTML 
