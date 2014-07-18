@@ -2,7 +2,7 @@ Sample is raw javascript, json, and HTML.
 
 ## JSON Sample
 
-''' javascript
+```javascript
 
 {
     "made-with-title": "made with:",
@@ -31,11 +31,11 @@ Sample is raw javascript, json, and HTML.
     ],
 }
 
-'''
+```
 
 ## HTML Sample (reference class or data-bind)
 
-''' html
+```html
 
 <div class="col-md-6">
     <p data-bind="made-with-title"></p>
@@ -49,11 +49,11 @@ Sample is raw javascript, json, and HTML.
     </ul>
 </div>
 
-'''
+```
 
 ## JavaScript Sample
 
-''' javascript
+```javascript
 
 directive: {
     "made-with-items": {
@@ -69,4 +69,4 @@ directive: {
 }
 
 $('#yourpage').render(data, directive);
-'''
+```
