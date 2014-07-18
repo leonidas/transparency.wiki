@@ -60,7 +60,6 @@ directive: {
         link: {
             href: function () { return this.href; }
         },
-        // This was counter intuitive
         icon: {
            src: function () { return this.icon.src; },
            title: function () { return this.icon.title; }
