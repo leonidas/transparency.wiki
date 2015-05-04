@@ -33,7 +33,7 @@ There are variations between different web browsers and use cases but generally 
 
 Also because Transparency templates do not need to be separately parsed or compiled Transparency does not increase the page load or Javascript code start-up time unlike the alternatives.
 
-### How small it is?
+### How small is it?
 
 Transparency is written in [CoffeeScript](http://coffeescript.org) programming language which
 translates itself to more or less human-readable Javascript source code.
